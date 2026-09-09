@@ -1,0 +1,32 @@
+# Lake build artifacts
+.lake/
+*.olean
+*.ilean
+*.c
+*.o
+*.so
+*.a
+
+# Temporary files
+*~
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+Desktop.ini
+._*
+
+# Lean specific
+__lean__
+__lean_installed__

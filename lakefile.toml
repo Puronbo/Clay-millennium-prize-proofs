@@ -1,0 +1,14 @@
+name = "palomar_submission"
+version = "0.1.0"
+defaultTargets = ["palomar_submission"]
+
+[[lean_lib]]
+name = "Palomar"
+path = "Palomar"
+
+[[lean_exe]]
+name = "palomar_submission"
+root = "src/Main"
+
+[dependencies]
+TheoremsAndConjectures = { path = "../theorems_and_conjectures" }
