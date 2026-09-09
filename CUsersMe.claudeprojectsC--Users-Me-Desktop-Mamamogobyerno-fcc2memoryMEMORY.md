@@ -1,0 +1,1 @@
+- [Gauge Theory and General Relativity Framework](gauge_theory_general_relativity_framework.md) - Extended physics formalization framework to include gauge theory and general relativity frameworks via stress-energy tensor formalism
